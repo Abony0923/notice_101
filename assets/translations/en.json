@@ -1,0 +1,20 @@
+{
+  "title": "Notices",
+  "mark_all": "Mark all read",
+  "all": "All",
+  "unread": "Unread",
+  "exams": "Exams",
+  "classes": "Classes",
+  "general": "General",
+  "new": "New",
+  "retry": "Retry",
+  "mark_failed": "Couldn't mark as read",
+  "refresh_failed": "Couldn't refresh",
+  "load_failed": "Couldn't load notices",
+  "check_connection": "Check your connection and try again.",
+  "empty": "No notices yet",
+  "empty_body": "New notices from your school show up here",
+  "caught_up": "You're all caught up",
+  "fail_next": "Next request will fail",
+  "language": "Change language"
+}
