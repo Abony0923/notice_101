@@ -6,9 +6,11 @@ A small notice board for students, built with Flutter. Unread notices stand out,
 
 ## How to run
 
+```
 flutter pub get
 dart run build_runner build
 flutter run
+```
 
 Tested on a Google Pixel 10 (Android 17). Android Studio with the Android SDK is needed, plus NDK 28.2.13676358.
 
